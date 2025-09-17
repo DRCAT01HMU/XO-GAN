@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="vi" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tổng Hợp Toàn Diện Lý Thuyết Xơ Gan</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafc;
+        }
+        thead th {
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+        .table-container {
+            max-height: 500px; /* Limit height for very long tables */
+            overflow-y: auto;
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <!-- Header and Navigation -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <h1 class="text-xl md:text-2xl font-bold text-teal-700">Lý Thuyết Trọng Tâm: Xơ Gan</h1>
+            <nav class="hidden lg:flex space-x-4">
+                <a href="#chan-doan" class="text-gray-600 hover:text-teal-600 font-medium">Chẩn Đoán</a>
+                <a href="#phan-loai" class="text-gray-600 hover:text-teal-600 font-medium">Phân Loại</a>
+                <a href="#bien-chung" class="text-gray-600 hover:text-teal-600 font-medium">Biến Chứng</a>
+                <a href="#dieu-tri" class="text-gray-600 hover:text-teal-600 font-medium">Điều Trị</a>
+                <a href="#thuoc-tranh" class="text-gray-600 hover:text-teal-600 font-medium">Thuốc Cần Tránh</a>
+            </nav>
+            <div class="lg:hidden">
+                <select id="mobile-nav" class="bg-gray-100 border border-gray-300 rounded-md p-2 text-gray-700 focus:outline-none focus:ring-2 focus:ring-teal-500">
+                    <option value="#top">Điều hướng nhanh...</option>
+                    <option value="#nguyen-nhan">1. Nguyên nhân</option>
+                    <option value="#chan-doan">2. Chẩn đoán</option>
+                    <option value="#phan-loai">3. Phân loại & Tiên lượng</option>
+                    <option value="#bien-chung">4. Biến chứng</option>
+                    <option value="#dieu-tri">5. Điều trị Biến chứng</option>
+                    <option value="#thuoc-tranh">6. Thuốc Cần Tránh</option>
+                </select>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-4 py-8">
+
+        <!-- Section 1: Nguyên nhân -->
+        <section id="nguyen-nhan" class="mb-12">
+            <h2 class="text-3xl font-bold text-gray-800 mb-6 border-l-4 border-teal-500 pl-4">1. Nguyên nhân gây Xơ Gan</h2>
+            <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+                <div class="overflow-x-auto">
+                    <table class="w-full text-sm text-left text-gray-600">
+                        <thead class="text-xs text-gray-700 uppercase bg-gray-100">
+                            <tr>
+                                <th scope="col" class="px-6 py-3 w-1/3">Nhóm Nguyên nhân</th>
+                                <th scope="col" class="px-6 py-3">Nguyên nhân Cụ thể</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="bg-white border-b"><td class="px-6 py-4 font-semibold text-teal-800">Do Virus (Phổ biến)</td><td class="px-6 py-4">Viêm gan virus B, C, D.</td></tr>
+                            <tr class="bg-gray-50 border-b"><td class="px-6 py-4 font-semibold text-teal-800">Do Rượu (Phổ biến)</td><td class="px-6 py-4">Lạm dụng rượu mạn tính.</td></tr>
+                            <tr class="bg-white border-b"><td class="px-6 py-4 font-semibold text-teal-800">Bệnh Chuyển hóa</td><td class="px-6 py-4">Gan nhiễm mỡ không do rượu (NASH), Bệnh ứ sắt di truyền (Hemochromatosis), Bệnh Wilson.</td></tr>
+                            <tr class="bg-gray-50 border-b"><td class="px-6 py-4 font-semibold text-teal-800">Do Ứ mật</td><td class="px-6 py-4">Xơ gan mật tiên phát (PBC), Viêm đường mật xơ hóa tiên phát (PSC), Tắc mật kéo dài.</td></tr>
+                            <tr class="bg-white border-b"><td class="px-6 py-4 font-semibold text-teal-800">Do Bệnh tự miễn</td><td class="px-6 py-4">Viêm gan tự miễn.</td></tr>
+                            <tr class="bg-gray-50 border-b"><td class="px-6 py-4 font-semibold text-teal-800">Bệnh Mạch máu Gan</td><td class="px-6 py-4">Hội chứng Budd-Chiari, Suy tim phải mạn tính.</td></tr>
+                            <tr class="bg-white"><td class="px-6 py-4 font-semibold text-teal-800">Do Thuốc và Độc chất</td><td class="px-6 py-4">Methotrexate, Isoniazid, Amiodarone (hiếm).</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: Chẩn đoán -->
+        <section id="chan-doan" class="mb-12">
+            <h2 class="text-3xl font-bold text-gray-800 mb-6 border-l-4 border-teal-500 pl-4">2. Tổng hợp Các phương pháp Chẩn đoán Xơ Gan</h2>
+            <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+                <div class="overflow-x-auto">
+                    <table class="w-full text-sm text-left text-gray-600">
+                        <thead class="text-xs text-gray-700 uppercase bg-gray-100">
+                            <tr>
+                                <th scope="col" class="px-6 py-3 w-1/4">Phương pháp</th>
+                                <th scope="col" class="px-6 py-3">Các dấu hiệu gợi ý Xơ Gan</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="bg-white border-b"><td class="px-6 py-4 font-semibold align-top">Lâm sàng</td><td class="px-6 py-4">Còn bù: Mệt mỏi, chán ăn. Khám thấy gan chắc, bờ sắc.<br>Mất bù: Vàng da, cổ trướng, phù, tuần hoàn bàng hệ, lách to, sao mạch, lòng bàn tay son, teo cơ, dấu "vẫy tay" (asterixis).</td></tr>
+                            <tr class="bg-gray-50 border-b"><td class="px-6 py-4 font-semibold align-top">Xét nghiệm máu</td><td class="px-6 py-4">Suy chức năng gan: Albumin giảm, Bilirubin tăng, INR kéo dài.<br>Tăng áp cửa: Tiểu cầu giảm (< 150,000/mm³).<br>Chỉ số khác: Tỷ lệ AST/ALT > 1 (thường > 2 trong bệnh gan do rượu).</td></tr>
+                            <tr class="bg-white border-b"><td class="px-6 py-4 font-semibold align-top">Chẩn đoán Hình ảnh</td><td class="px-6 py-4">Siêu âm: Gan bờ không đều, nhu mô thô, phì đại thùy đuôi, lách to, cổ trướng, tĩnh mạch cửa giãn.<br>CT/MRI: Các dấu hiệu tương tự siêu âm, có giá trị hơn trong việc phát hiện HCC.</td></tr>
+                            <tr class="bg-gray-50 border-b"><td class="px-6 py-4 font-semibold align-top">Thăm dò không xâm lấn</td><td class="px-6 py-4">Đo độ đàn hồi gan (FibroScan): Đo độ cứng của gan. Giá trị > 12-14 kPa rất gợi ý xơ gan (F4).<br>Các chỉ số huyết thanh (APRI, FIB-4): Dựa vào men gan và tiểu cầu để ước tính mức độ xơ hóa.</td></tr>
+                            <tr class="bg-white border-b"><td class="px-6 py-4 font-semibold align-top">Nội soi Tiêu hóa trên</td><td class="px-6 py-4">Phát hiện và phân độ giãn tĩnh mạch thực quản/phình vị, bệnh dạ dày do tăng áp cửa (PHG).</td></tr>
+                            <tr class="bg-gray-50"><td class="px-6 py-4 font-semibold align-top text-red-600">Sinh thiết gan (Tiêu chuẩn vàng)</td><td class="px-6 py-4">Xác định sự hiện diện của xơ hóa bắc cầu và các nốt tái tạo, đảo lộn cấu trúc tiểu thùy.</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Phân loại & Tiên lượng -->
+        <section id="phan-loai" class="mb-12">
+            <h2 class="text-3xl font-bold text-gray-800 mb-6 border-l-4 border-teal-500 pl-4">3. Phân loại và Tiên lượng</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-3">Phân biệt Xơ gan Còn bù và Mất bù</h3>
+                    <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                        <table class="w-full text-sm">
+                            <thead class="bg-gray-100"><tr class="text-left"><th class="px-4 py-2">Đặc điểm</th><th class="px-4 py-2">Còn bù</th><th class="px-4 py-2">Mất bù</th></tr></thead>
+                            <tbody>
+                                <tr class="border-t"><td class="px-4 py-2 font-semibold">Biến chứng</td><td class="px-4 py-2">Không</td><td class="px-4 py-2 text-red-600">Có</td></tr>
+                                <tr class="border-t bg-gray-50"><td class="px-4 py-2 font-semibold">Sống sót trung bình</td><td class="px-4 py-2 text-green-600">>10 năm</td><td class="px-4 py-2 text-red-600">~2 năm</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold mb-3">Thang điểm Child-Pugh</h3>
+                    <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                        <table class="w-full text-sm">
+                            <thead class="bg-gray-100"><tr class="text-center"><th class="px-2 py-2">Điểm</th><th class="px-2 py-2">1</th><th class="px-2 py-2">2</th><th class="px-2 py-2">3</th></tr></thead>
+                            <tbody>
+                                <tr class="border-t"><td class="px-2 py-1 font-semibold">Bilirubin (µmol/L)</td><td class="px-2 py-1 text-center">&lt;35</td><td class="px-2 py-1 text-center">35-50</td><td class="px-2 py-1 text-center">&gt;50</td></tr>
+                                <tr class="border-t bg-gray-50"><td class="px-2 py-1 font-semibold">Albumin (g/L)</td><td class="px-2 py-1 text-center">&gt;35</td><td class="px-2 py-1 text-center">28-35</td><td class="px-2 py-1 text-center">&lt;28</td></tr>
+                                <tr class="border-t"><td class="px-2 py-1 font-semibold">INR</td><td class="px-2 py-1 text-center">&lt;1.7</td><td class="px-2 py-1 text-center">1.7-2.3</td><td class="px-2 py-1 text-center">&gt;2.3</td></tr>
+                                <tr class="border-t bg-gray-50"><td class="px-2 py-1 font-semibold">Cổ trướng</td><td class="px-2 py-1 text-center">Không</td><td class="px-2 py-1 text-center">Nhẹ</td><td class="px-2 py-1 text-center">Vừa/Nặng</td></tr>
+                                <tr class="border-t"><td class="px-2 py-1 font-semibold">Bệnh não gan</td><td class="px-2 py-1 text-center">Không</td><td class="px-2 py-1 text-center">Độ 1-2</td><td class="px-2 py-1 text-center">Độ 3-4</td></tr>
+                            </tbody>
+                            <tfoot class="bg-teal-600 text-white font-semibold text-xs"><tr class="text-center"><td class="px-2 py-2">Phân loại</td><td class="px-2 py-2">A (5-6đ)</td><td class="px-2 py-2">B (7-9đ)</td><td class="px-2 py-2">C (10-15đ)</td></tr></tfoot>
+                        </table>
+                    </div>
+                </div>
+            </div>
+            <p class="text-sm mt-4 text-gray-600">Lưu ý: Thang điểm MELD/MELD-Na (dựa trên Bilirubin, INR, Creatinine, Na+) là tiêu chuẩn chính để ưu tiên ghép gan.</p>
+        </section>
+
+        <!-- Section 4: Biến chứng -->
+        <section id="bien-chung" class="mb-12">
+            <h2 class="text-3xl font-bold text-gray-800 mb-6 border-l-4 border-teal-500 pl-4">4. Tổng quan các Biến chứng Chính của Xơ gan</h2>
+             <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+                <div class="overflow-x-auto">
+                    <table class="w-full text-sm text-left text-gray-600">
+                        <thead class="text-xs text-gray-700 uppercase bg-gray-100">
+                            <tr><th class="px-6 py-3">Biến chứng</th><th class="px-6 py-3">Mô tả và Điểm chính</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr class="border-b"><td class="px-6 py-4 font-semibold align-top">Xuất huyết do vỡ giãn TMTQ</td><td class="px-6 py-4">Cấp cứu đe dọa tính mạng. Cần nội soi cấp cứu để thắt cầm máu.</td></tr>
+                            <tr class="bg-gray-50 border-b"><td class="px-6 py-4 font-semibold align-top">Cổ trướng</td><td class="px-6 py-4">Tích tụ dịch trong ổ bụng. Dấu hiệu mất bù phổ biến nhất. Điều trị nền tảng là hạn chế muối và dùng lợi tiểu.</td></tr>
+                            <tr class="border-b"><td class="px-6 py-4 font-semibold align-top">Viêm phúc mạc NK tiên phát (SBP)</td><td class="px-6 py-4">Nhiễm khuẩn dịch cổ trướng. Chẩn đoán: BCĐNTT ≥ 250/mm³. Cần dùng kháng sinh ngay.</td></tr>
+                            <tr class="bg-gray-50 border-b"><td class="px-6 py-4 font-semibold align-top">Bệnh não gan</td><td class="px-6 py-4">Rối loạn chức năng não do tích tụ amoniac. Cần tìm và điều trị yếu tố khởi phát (táo bón, nhiễm trùng...).</td></tr>
+                             <tr class="border-b"><td class="px-6 py-4 font-semibold align-top">Hội chứng gan-thận (HRS)</td><td class="px-6 py-4">Suy thận chức năng do co mạch thận nặng. Tiên lượng rất xấu.</td></tr>
+                            <tr class="bg-gray-50 border-b"><td class="px-6 py-4 font-semibold align-top">Ung thư biểu mô tế bào gan (HCC)</td><td class="px-6 py-4">Bệnh nhân xơ gan cần tầm soát định kỳ mỗi 6 tháng bằng siêu âm và/hoặc AFP.</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 5: Điều trị Biến chứng -->
+        <section id="dieu-tri" class="mb-12">
+            <h2 class="text-3xl font-bold text-gray-800 mb-6 border-l-4 border-teal-500 pl-4">5. Hướng dẫn Điều trị các Biến chứng Trọng tâm</h2>
+            <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+                <div class="overflow-x-auto">
+                    <table class="w-full text-sm text-left text-gray-600">
+                        <thead class="text-xs text-white uppercase bg-teal-700">
+                            <tr>
+                                <th class="px-6 py-3">Tình huống Lâm sàng</th>
+                                <th class="px-6 py-3">Can thiệp Điều trị Chính</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="border-b bg-gray-50"><td colspan="2" class="px-6 py-2 font-bold text-teal-800">Cổ trướng</td></tr>
+                            <tr class="border-b"><td class="px-6 py-4 font-semibold">Cổ trướng lần đầu</td><td class="px-6 py-4">1. Hạn chế muối nghiêm ngặt (< 2g/ngày).<br>2. Bắt đầu Spironolactone 100mg/ngày, tăng dần.<br>3. Thêm Furosemide 40mg/ngày nếu cần.</td></tr>
+                            <tr class="bg-gray-50 border-b"><td class="px-6 py-4 font-semibold">Cổ trướng kháng trị</td><td class="px-6 py-4">1. Chọc tháo dịch lượng lớn (LVP).<br>2. Truyền Albumin (8g/lít dịch tháo ra nếu > 5 lít).<br>3. Xem xét đặt TIPS.</td></tr>
+
+                            <tr class="border-b bg-gray-50"><td colspan="2" class="px-6 py-2 font-bold text-teal-800">Xuất huyết do giãn Tĩnh mạch Thực quản (TMTQ)</td></tr>
+                            <tr class="border-b"><td class="px-6 py-4 font-semibold">Dự phòng tiên phát (chưa từng chảy máu)</td><td class="px-6 py-4">TMTQ nhỏ có nguy cơ cao hoặc TMTQ trung bình/lớn: Dùng thuốc chẹn beta không chọn lọc (Propranolol) HOẶC Thắt TMTQ dự phòng (EVL).</td></tr>
+                             <tr class="bg-gray-50 border-b"><td class="px-6 py-4 font-semibold">Chảy máu cấp</td><td class="px-6 py-4">1. Hồi sức, bảo vệ đường thở.<br>2. Thuốc co mạch tạng (Octreotide/Terlipressin) IV.<br>3. Kháng sinh dự phòng (Ceftriaxone) IV.<br>4. Nội soi cấp cứu (< 12h) để thắt TMTQ (EVL).</td></tr>
+                            <tr class="border-b"><td class="px-6 py-4 font-semibold">Dự phòng thứ phát (đã từng chảy máu)</td><td class="px-6 py-4">Phối hợp CẢ HAI: Thuốc chẹn beta không chọn lọc + Thắt TMTQ định kỳ.</td></tr>
+
+                            <tr class="border-b bg-gray-50"><td colspan="2" class="px-6 py-2 font-bold text-teal-800">Các Biến chứng Khác</td></tr>
+                            <tr class="border-b"><td class="px-6 py-4 font-semibold">Bệnh não gan</td><td class="px-6 py-4">1. Tìm và điều trị yếu tố khởi phát (nhiễm trùng, táo bón, xuất huyết...).<br>2. Lactulose (uống hoặc thụt) để đạt 2-3 lần đi ngoài phân mềm/ngày.<br>3. Rifaximin (nếu tái phát hoặc không đáp ứng).</td></tr>
+                            <tr class="bg-gray-50 border-b"><td class="px-6 py-4 font-semibold">Viêm phúc mạc NK tiên phát (SBP)</td><td class="px-6 py-4">1. Cephalosporin thế hệ 3 (Cefotaxime/Ceftriaxone) IV.<br>2. Truyền Albumin nếu có suy thận hoặc bilirubin cao.<br>3. Dự phòng thứ phát dài hạn bằng kháng sinh uống (Norfloxacin).</td></tr>
+                            <tr class="border-b"><td class="px-6 py-4 font-semibold">Hội chứng gan-thận (HRS)</td><td class="px-6 py-4">1. Ngừng lợi tiểu, NSAIDs.<br>2. Phối hợp Albumin + Thuốc co mạch (Terlipressin hoặc Midodrine + Octreotide).<br>3. Xem xét ghép gan khẩn cấp.</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 6: Thuốc cần tránh -->
+        <section id="thuoc-tranh" class="mb-12">
+            <h2 class="text-3xl font-bold text-red-700 mb-6 border-l-4 border-red-500 pl-4">6. Các Thuốc cần Tránh hoặc Thận trọng</h2>
+            <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+                <div class="overflow-x-auto">
+                    <table class="w-full text-sm text-left text-gray-600">
+                        <thead class="text-xs text-white uppercase bg-red-600">
+                            <tr>
+                                <th class="px-6 py-3 w-1/4">Loại thuốc</th>
+                                <th class="px-6 py-3">Lý do và Mức độ Thận trọng</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="bg-white border-b"><td class="px-6 py-4 font-semibold">NSAIDs (Ibuprofen, Diclofenac...)</td><td class="px-6 py-4">CHỐNG CHỈ ĐỊNH. Nguy cơ cao gây suy thận cấp (HRS) và xuất huyết tiêu hóa do ức chế prostaglandin.</td></tr>
+                            <tr class="bg-gray-50 border-b"><td class="px-6 py-4 font-semibold">Benzodiazepines (Diazepam...)</td><td class="px-6 py-4">CHỐNG CHỈ ĐỊNH. Dễ dàng khởi phát hoặc làm nặng thêm bệnh não gan.</td></tr>
+                            <tr class="bg-white border-b"><td class="px-6 py-4 font-semibold">ACEI / ARB</td><td class="px-6 py-4">THẬN TRỌNG CAO ĐỘ. Có thể gây tụt huyết áp và suy thận nặng, đặc biệt ở bệnh nhân có cổ trướng.</td></tr>
+                             <tr class="bg-gray-50"><td class="px-6 py-4 font-semibold">Aminoglycosides</td><td class="px-6 py-4">THẬN TRỌNG. Độc tính trên thận, nên ưu tiên các kháng sinh thay thế an toàn hơn.</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Back to Top Button -->
+    <button id="to-top-button" title="Go to top"
+        class="hidden fixed z-50 bottom-10 right-10 p-4 border-0 w-14 h-14 rounded-full shadow-md bg-teal-500 hover:bg-teal-600 text-white text-lg font-semibold transition-all duration-300">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 mx-auto" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 15l7-7 7 7" />
+        </svg>
+    </button>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white mt-12">
+        <div class="container mx-auto px-4 py-6 text-center">
+            <p class="text-sm font-semibold">Dữ liệu được biên soạn và tổng hợp bởi TEAMDRCAT dựa trên kiến thức chuẩn Y Hà Nội và các hướng dẫn Y Khoa cập nhật.</p>
+        </div>
+    </footer>
+
+    <script>
+        // JavaScript for mobile navigation
+        document.getElementById('mobile-nav').addEventListener('change', function() {
+            const selectedValue = this.value;
+            if (selectedValue && selectedValue !== "#top") {
+                document.querySelector(selectedValue).scrollIntoView({ behavior: 'smooth' });
+            } else if (selectedValue === "#top") {
+                 window.scrollTo({ top: 0, behavior: 'smooth' });
+            }
+        });
+
+        // JavaScript for Back to Top button
+        const toTopButton = document.getElementById('to-top-button');
+        window.onscroll = function () {
+            if (document.body.scrollTop > 200 || document.documentElement.scrollTop > 200) {
+                toTopButton.classList.remove('hidden');
+            } else {
+                toTopButton.classList.add('hidden');
+            }
+        };
+
+        toTopButton.onclick = function (e) {
+            e.preventDefault();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+    </script>
+
+</body>
+</html>
+
